@@ -1,0 +1,34 @@
+{
+  "retrieved": "2026-12-23",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets)",
+  "licence": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+  "files": [
+    {
+      "name": "35100068-eng.zip",
+      "title": "Number, rate and percentage changes in rates of homicide victims",
+      "url": "https://www150.statcan.gc.ca/n1/tbl/csv/35100068-eng.zip",
+      "retrieved": "2026-12-23",
+      "madeBySource": "2026-07-22",
+      "bytes": 29458,
+      "sha256": "7f1236ed37119409918722656ea34ebe2cdcb75ac9e112bf11f570739ed9fed5"
+    },
+    {
+      "name": "35100069-eng.zip",
+      "title": "Number of homicide victims, by method used to commit the homicide",
+      "url": "https://www150.statcan.gc.ca/n1/tbl/csv/35100069-eng.zip",
+      "retrieved": "2026-12-23",
+      "madeBySource": "2026-07-22",
+      "bytes": 4224,
+      "sha256": "999547cbdda986b97afa8fe2fd2a2dd756e8cb9481b835ecb6eb9d281484eab6"
+    },
+    {
+      "name": "35100071-eng.zip",
+      "title": "Number and rate of homicide victims, by Census Metropolitan Areas",
+      "url": "https://www150.statcan.gc.ca/n1/tbl/csv/35100071-eng.zip",
+      "retrieved": "2026-12-23",
+      "madeBySource": "2026-07-22",
+      "bytes": 27963,
+      "sha256": "2f8dd032ba7c28e30760fad24708121bd99f4c64fad61b06319aa6a36f81f751"
+    }
+  ]
+}

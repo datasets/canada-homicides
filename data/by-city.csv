@@ -1,0 +1,1431 @@
+year,city,province,homicides,rate_per_100k
+1981,Calgary,Alberta,16,2.70
+1981,Edmonton,Alberta,23,3.50
+1981,Greater Sudbury,Ontario,4,2.67
+1981,Halifax,Nova Scotia,4,1.44
+1981,Hamilton,Ontario,18,3.32
+1981,Kitchener-Cambridge-Waterloo,Ontario,3,1.04
+1981,London,Ontario,6,2.11
+1981,Montréal,Quebec,111,3.92
+1981,Rest of Canada,,266,2.52
+1981,Oshawa,Ontario,0,0.00
+1981,Ottawa-Gatineau (Ontario part),Ontario,5,0.76
+1981,Ottawa-Gatineau (Quebec part),Quebec,5,2.44
+1981,Québec,Quebec,13,2.26
+1981,Regina,Saskatchewan,9,5.48
+1981,Saguenay,Quebec,1,0.74
+1981,Saint John,New Brunswick,5,4.39
+1981,Saskatoon,Saskatchewan,4,2.59
+1981,St. Catharines-Niagara,Ontario,1,0.33
+1981,St. John's,Newfoundland and Labrador,1,0.65
+1981,Thunder Bay,Ontario,3,2.47
+1981,Toronto,Ontario,71,2.37
+1981,Trois-Rivières,Quebec,0,0.00
+1981,Vancouver,British Columbia,49,3.86
+1981,Victoria,British Columbia,3,1.28
+1981,Windsor,Ontario,4,1.63
+1981,Winnipeg,Manitoba,22,3.76
+1982,Calgary,Alberta,13,2.09
+1982,Edmonton,Alberta,21,3.09
+1982,Greater Sudbury,Ontario,1,0.67
+1982,Halifax,Nova Scotia,3,1.07
+1982,Hamilton,Ontario,9,1.65
+1982,Kitchener-Cambridge-Waterloo,Ontario,9,3.08
+1982,London,Ontario,3,1.05
+1982,Montréal,Quebec,113,3.97
+1982,Rest of Canada,,284,2.68
+1982,Oshawa,Ontario,2,1.28
+1982,Ottawa-Gatineau (Ontario part),Ontario,15,2.27
+1982,Ottawa-Gatineau (Quebec part),Quebec,5,2.44
+1982,Québec,Quebec,11,1.90
+1982,Regina,Saskatchewan,8,4.79
+1982,Saguenay,Quebec,2,1.48
+1982,Saint John,New Brunswick,2,1.76
+1982,Saskatoon,Saskatchewan,2,1.26
+1982,St. Catharines-Niagara,Ontario,11,3.61
+1982,St. John's,Newfoundland and Labrador,3,1.93
+1982,Thunder Bay,Ontario,3,2.49
+1982,Toronto,Ontario,61,2.00
+1982,Trois-Rivières,Quebec,4,3.56
+1982,Vancouver,British Columbia,56,4.35
+1982,Victoria,British Columbia,2,0.85
+1982,Windsor,Ontario,8,3.28
+1982,Winnipeg,Manitoba,16,2.71
+1983,Calgary,Alberta,18,2.89
+1983,Edmonton,Alberta,25,3.63
+1983,Greater Sudbury,Ontario,5,3.39
+1983,Halifax,Nova Scotia,1,0.35
+1983,Hamilton,Ontario,22,4.02
+1983,Kitchener-Cambridge-Waterloo,Ontario,4,1.36
+1983,London,Ontario,5,1.74
+1983,Montréal,Quebec,116,4.07
+1983,Rest of Canada,,277,2.59
+1983,Oshawa,Ontario,3,1.89
+1983,Ottawa-Gatineau (Ontario part),Ontario,18,2.73
+1983,Ottawa-Gatineau (Quebec part),Quebec,3,1.46
+1983,Québec,Quebec,16,2.75
+1983,Regina,Saskatchewan,10,5.88
+1983,Saguenay,Quebec,2,1.48
+1983,Saint John,New Brunswick,3,2.65
+1983,Saskatoon,Saskatchewan,7,4.28
+1983,St. Catharines-Niagara,Ontario,6,1.97
+1983,St. John's,Newfoundland and Labrador,2,1.27
+1983,Thunder Bay,Ontario,3,2.49
+1983,Toronto,Ontario,60,1.94
+1983,Trois-Rivières,Quebec,2,1.77
+1983,Vancouver,British Columbia,44,3.37
+1983,Victoria,British Columbia,7,2.93
+1983,Windsor,Ontario,5,2.04
+1983,Winnipeg,Manitoba,18,3.01
+1984,Calgary,Alberta,10,1.62
+1984,Edmonton,Alberta,22,3.20
+1984,Greater Sudbury,Ontario,2,1.37
+1984,Halifax,Nova Scotia,6,2.09
+1984,Hamilton,Ontario,13,2.36
+1984,Kitchener-Cambridge-Waterloo,Ontario,6,2.01
+1984,London,Ontario,6,2.06
+1984,Montréal,Quebec,114,3.99
+1984,Rest of Canada,,288,2.68
+1984,Oshawa,Ontario,0,0.00
+1984,Ottawa-Gatineau (Ontario part),Ontario,1,0.15
+1984,Ottawa-Gatineau (Quebec part),Quebec,6,2.93
+1984,Québec,Quebec,7,1.19
+1984,Regina,Saskatchewan,8,4.63
+1984,Saguenay,Quebec,1,0.74
+1984,Saint John,New Brunswick,1,0.88
+1984,Saskatoon,Saskatchewan,4,2.37
+1984,St. Catharines-Niagara,Ontario,7,2.29
+1984,St. John's,Newfoundland and Labrador,0,0.00
+1984,Thunder Bay,Ontario,7,5.79
+1984,Toronto,Ontario,73,2.32
+1984,Trois-Rivières,Quebec,0,0.00
+1984,Vancouver,British Columbia,44,3.30
+1984,Victoria,British Columbia,8,3.32
+1984,Windsor,Ontario,9,3.66
+1984,Winnipeg,Manitoba,24,3.97
+1985,Calgary,Alberta,16,2.57
+1985,Edmonton,Alberta,19,2.76
+1985,Greater Sudbury,Ontario,1,0.69
+1985,Halifax,Nova Scotia,9,3.07
+1985,Hamilton,Ontario,14,2.53
+1985,Kitchener-Cambridge-Waterloo,Ontario,7,2.30
+1985,London,Ontario,7,2.37
+1985,Montréal,Quebec,105,3.66
+1985,Rest of Canada,,286,2.47
+1985,Oshawa,Ontario,2,1.21
+1985,Ottawa-Gatineau (Ontario part),Ontario,15,2.27
+1985,Ottawa-Gatineau (Quebec part),Quebec,9,4.39
+1985,Québec,Quebec,17,2.88
+1985,Regina,Saskatchewan,6,3.43
+1985,Saguenay,Quebec,1,0.74
+1985,Saint John,New Brunswick,2,1.76
+1985,Saskatoon,Saskatchewan,2,1.15
+1985,St. Catharines-Niagara,Ontario,9,2.95
+1985,St. John's,Newfoundland and Labrador,2,1.24
+1985,Thunder Bay,Ontario,4,3.29
+1985,Toronto,Ontario,72,2.24
+1985,Trois-Rivières,Quebec,6,5.27
+1985,Vancouver,British Columbia,66,4.87
+1985,Victoria,British Columbia,2,0.82
+1985,Windsor,Ontario,9,3.64
+1985,Winnipeg,Manitoba,16,2.62
+1986,Calgary,Alberta,13,1.88
+1986,Edmonton,Alberta,23,2.89
+1986,Greater Sudbury,Ontario,2,1.31
+1986,Halifax,Nova Scotia,5,1.65
+1986,Hamilton,Ontario,12,2.09
+1986,Kitchener-Cambridge-Waterloo,Ontario,4,1.25
+1986,London,Ontario,1,0.28
+1986,Montréal,Quebec,87,2.81
+1986,Rest of Canada,,248,2.41
+1986,Oshawa,Ontario,3,1.43
+1986,Ottawa-Gatineau (Ontario part),Ontario,7,1.06
+1986,Ottawa-Gatineau (Quebec part),Quebec,5,2.44
+1986,Québec,Quebec,7,1.13
+1986,Regina,Saskatchewan,8,4.20
+1986,Saguenay,Quebec,3,1.85
+1986,Saint John,New Brunswick,2,1.61
+1986,Saskatoon,Saskatchewan,2,0.97
+1986,Sherbrooke,Quebec,1,0.74
+1986,St. Catharines-Niagara,Ontario,6,1.70
+1986,St. John's,Newfoundland and Labrador,1,0.61
+1986,Thunder Bay,Ontario,1,0.79
+1986,Toronto,Ontario,46,1.28
+1986,Trois-Rivières,Quebec,3,2.28
+1986,Vancouver,British Columbia,43,2.97
+1986,Victoria,British Columbia,6,2.26
+1986,Windsor,Ontario,3,1.15
+1986,Winnipeg,Manitoba,25,3.86
+1987,Calgary,Alberta,22,3.16
+1987,Edmonton,Alberta,29,3.61
+1987,Greater Sudbury,Ontario,11,7.19
+1987,Halifax,Nova Scotia,9,2.93
+1987,Hamilton,Ontario,7,1.19
+1987,Kitchener-Cambridge-Waterloo,Ontario,5,1.51
+1987,London,Ontario,5,1.39
+1987,Montréal,Quebec,88,2.79
+1987,Rest of Canada,,235,2.27
+1987,Oshawa,Ontario,3,1.38
+1987,Ottawa-Gatineau (Ontario part),Ontario,10,1.48
+1987,Ottawa-Gatineau (Quebec part),Quebec,3,1.44
+1987,Québec,Quebec,10,1.60
+1987,Regina,Saskatchewan,9,4.65
+1987,Saguenay,Quebec,2,1.24
+1987,Saint John,New Brunswick,7,5.60
+1987,Saskatoon,Saskatchewan,5,2.37
+1987,Sherbrooke,Quebec,1,0.73
+1987,St. Catharines-Niagara,Ontario,11,3.09
+1987,St. John's,Newfoundland and Labrador,2,1.21
+1987,Thunder Bay,Ontario,6,4.75
+1987,Toronto,Ontario,76,2.05
+1987,Trois-Rivières,Quebec,5,3.75
+1987,Vancouver,British Columbia,44,2.98
+1987,Victoria,British Columbia,2,0.74
+1987,Windsor,Ontario,7,2.65
+1987,Winnipeg,Manitoba,30,4.59
+1988,Calgary,Alberta,13,1.83
+1988,Edmonton,Alberta,32,3.97
+1988,Greater Sudbury,Ontario,3,1.95
+1988,Halifax,Nova Scotia,9,2.89
+1988,Hamilton,Ontario,13,2.19
+1988,Kitchener-Cambridge-Waterloo,Ontario,6,1.76
+1988,London,Ontario,3,0.82
+1988,Montréal,Quebec,71,2.23
+1988,Rest of Canada,,230,2.21
+1988,Oshawa,Ontario,3,1.32
+1988,Ottawa-Gatineau (Ontario part),Ontario,10,1.45
+1988,Ottawa-Gatineau (Quebec part),Quebec,7,3.31
+1988,Québec,Quebec,10,1.58
+1988,Regina,Saskatchewan,7,3.60
+1988,Saguenay,Quebec,2,1.24
+1988,Saint John,New Brunswick,4,3.18
+1988,Saskatoon,Saskatchewan,1,0.47
+1988,Sherbrooke,Quebec,2,1.44
+1988,St. Catharines-Niagara,Ontario,12,3.33
+1988,St. John's,Newfoundland and Labrador,2,1.19
+1988,Thunder Bay,Ontario,3,2.36
+1988,Toronto,Ontario,68,1.79
+1988,Trois-Rivières,Quebec,2,1.48
+1988,Vancouver,British Columbia,35,2.30
+1988,Victoria,British Columbia,7,2.53
+1988,Windsor,Ontario,7,2.64
+1988,Winnipeg,Manitoba,14,2.13
+1989,Calgary,Alberta,10,1.37
+1989,Edmonton,Alberta,31,3.77
+1989,Greater Sudbury,Ontario,1,0.64
+1989,Halifax,Nova Scotia,5,1.58
+1989,Hamilton,Ontario,9,1.48
+1989,Kitchener-Cambridge-Waterloo,Ontario,4,1.13
+1989,London,Ontario,4,1.06
+1989,Montréal,Quebec,123,3.80
+1989,Rest of Canada,,266,2.52
+1989,Oshawa,Ontario,5,2.10
+1989,Ottawa-Gatineau (Ontario part),Ontario,9,1.27
+1989,Ottawa-Gatineau (Quebec part),Quebec,5,2.30
+1989,Québec,Quebec,14,2.18
+1989,Regina,Saskatchewan,3,1.55
+1989,Saguenay,Quebec,2,1.24
+1989,Saint John,New Brunswick,3,2.37
+1989,Saskatoon,Saskatchewan,2,0.94
+1989,Sherbrooke,Quebec,3,2.13
+1989,St. Catharines-Niagara,Ontario,4,1.09
+1989,St. John's,Newfoundland and Labrador,0,0.00
+1989,Thunder Bay,Ontario,1,0.78
+1989,Toronto,Ontario,73,1.86
+1989,Trois-Rivières,Quebec,2,1.47
+1989,Vancouver,British Columbia,44,2.81
+1989,Victoria,British Columbia,4,1.41
+1989,Windsor,Ontario,7,2.62
+1989,Winnipeg,Manitoba,20,3.03
+1990,Calgary,Alberta,15,2.00
+1990,Edmonton,Alberta,29,3.45
+1990,Greater Sudbury,Ontario,6,3.75
+1990,Halifax,Nova Scotia,3,0.93
+1990,Hamilton,Ontario,10,1.63
+1990,Kitchener-Cambridge-Waterloo,Ontario,2,0.55
+1990,London,Ontario,6,1.55
+1990,Montréal,Quebec,105,3.21
+1990,Rest of Canada,,253,2.37
+1990,Oshawa,Ontario,2,0.82
+1990,Ottawa-Gatineau (Ontario part),Ontario,11,1.52
+1990,Ottawa-Gatineau (Quebec part),Quebec,2,0.88
+1990,Québec,Quebec,15,2.30
+1990,Regina,Saskatchewan,9,4.64
+1990,Saguenay,Quebec,6,3.68
+1990,Saint John,New Brunswick,2,1.56
+1990,Saskatoon,Saskatchewan,9,4.23
+1990,Sherbrooke,Quebec,2,1.40
+1990,St. Catharines-Niagara,Ontario,9,2.42
+1990,St. John's,Newfoundland and Labrador,0,0.00
+1990,Thunder Bay,Ontario,1,0.78
+1990,Toronto,Ontario,72,1.80
+1990,Trois-Rivières,Quebec,1,0.73
+1990,Vancouver,British Columbia,54,3.36
+1990,Victoria,British Columbia,8,2.76
+1990,Windsor,Ontario,5,1.86
+1990,Winnipeg,Manitoba,20,3.00
+1991,Calgary,Alberta,19,2.47
+1991,Edmonton,Alberta,25,2.92
+1991,Greater Sudbury,Ontario,7,4.28
+1991,Halifax,Nova Scotia,9,2.75
+1991,Hamilton,Ontario,16,2.57
+1991,Kitchener-Cambridge-Waterloo,Ontario,11,2.82
+1991,London,Ontario,2,0.51
+1991,Montréal,Quebec,100,3.11
+1991,Rest of Canada,,292,2.70
+1991,Oshawa,Ontario,12,4.89
+1991,Ottawa-Gatineau (Ontario part),Ontario,17,2.36
+1991,Ottawa-Gatineau (Quebec part),Quebec,3,1.29
+1991,Québec,Quebec,13,1.96
+1991,Regina,Saskatchewan,4,2.05
+1991,Saguenay,Quebec,1,0.61
+1991,Saint John,New Brunswick,4,3.10
+1991,Saskatoon,Saskatchewan,7,3.28
+1991,Sherbrooke,Quebec,1,0.72
+1991,St. Catharines-Niagara,Ontario,11,2.69
+1991,St. John's,Newfoundland and Labrador,3,1.71
+1991,Thunder Bay,Ontario,3,2.33
+1991,Toronto,Ontario,102,2.53
+1991,Trois-Rivières,Quebec,3,2.10
+1991,Vancouver,British Columbia,65,3.94
+1991,Victoria,British Columbia,1,0.34
+1991,Windsor,Ontario,7,2.58
+1991,Winnipeg,Manitoba,16,2.41
+1992,Calgary,Alberta,32,4.07
+1992,Edmonton,Alberta,34,3.90
+1992,Greater Sudbury,Ontario,6,3.61
+1992,Halifax,Nova Scotia,8,2.41
+1992,Hamilton,Ontario,13,2.07
+1992,Kitchener-Cambridge-Waterloo,Ontario,7,1.76
+1992,London,Ontario,10,2.50
+1992,Montréal,Quebec,108,3.32
+1992,Rest of Canada,,280,2.57
+1992,Oshawa,Ontario,5,1.98
+1992,Ottawa-Gatineau (Ontario part),Ontario,14,1.90
+1992,Ottawa-Gatineau (Quebec part),Quebec,1,0.42
+1992,Québec,Quebec,5,0.74
+1992,Regina,Saskatchewan,4,2.04
+1992,Saguenay,Quebec,1,0.60
+1992,Saint John,New Brunswick,3,2.32
+1992,Saskatoon,Saskatchewan,7,3.25
+1992,Sherbrooke,Quebec,0,0.00
+1992,St. Catharines-Niagara,Ontario,11,2.67
+1992,St. John's,Newfoundland and Labrador,1,0.56
+1992,Thunder Bay,Ontario,7,5.38
+1992,Toronto,Ontario,88,2.14
+1992,Trois-Rivières,Quebec,1,0.69
+1992,Vancouver,British Columbia,60,3.55
+1992,Victoria,British Columbia,5,1.66
+1992,Windsor,Ontario,9,3.28
+1992,Winnipeg,Manitoba,14,2.10
+1993,Calgary,Alberta,9,1.13
+1993,Edmonton,Alberta,27,3.07
+1993,Greater Sudbury,Ontario,3,1.80
+1993,Halifax,Nova Scotia,7,2.09
+1993,Hamilton,Ontario,8,1.27
+1993,Kitchener-Cambridge-Waterloo,Ontario,8,1.98
+1993,London,Ontario,6,1.48
+1993,Montréal,Quebec,98,2.98
+1993,Rest of Canada,,233,2.13
+1993,Oshawa,Ontario,5,1.94
+1993,Ottawa-Gatineau (Ontario part),Ontario,12,1.59
+1993,Ottawa-Gatineau (Quebec part),Quebec,3,1.23
+1993,Québec,Quebec,11,1.61
+1993,Regina,Saskatchewan,4,2.03
+1993,Saguenay,Quebec,1,0.60
+1993,Saint John,New Brunswick,2,1.54
+1993,Saskatoon,Saskatchewan,6,2.77
+1993,Sherbrooke,Quebec,0,0.00
+1993,St. Catharines-Niagara,Ontario,6,1.45
+1993,St. John's,Newfoundland and Labrador,4,2.24
+1993,Thunder Bay,Ontario,5,3.83
+1993,Toronto,Ontario,71,1.69
+1993,Trois-Rivières,Quebec,4,2.75
+1993,Vancouver,British Columbia,61,3.52
+1993,Victoria,British Columbia,7,2.30
+1993,Windsor,Ontario,10,3.60
+1993,Winnipeg,Manitoba,15,2.23
+1994,Calgary,Alberta,17,2.09
+1994,Edmonton,Alberta,24,2.72
+1994,Greater Sudbury,Ontario,3,1.80
+1994,Halifax,Nova Scotia,8,2.36
+1994,Hamilton,Ontario,13,2.04
+1994,Kitchener-Cambridge-Waterloo,Ontario,3,0.73
+1994,London,Ontario,6,1.47
+1994,Montréal,Quebec,70,2.12
+1994,Rest of Canada,,226,2.05
+1994,Oshawa,Ontario,5,1.90
+1994,Ottawa-Gatineau (Ontario part),Ontario,12,1.57
+1994,Ottawa-Gatineau (Quebec part),Quebec,5,2.01
+1994,Québec,Quebec,10,1.45
+1994,Regina,Saskatchewan,3,1.52
+1994,Saguenay,Quebec,1,0.60
+1994,Saint John,New Brunswick,6,4.64
+1994,Saskatoon,Saskatchewan,10,4.59
+1994,Sherbrooke,Quebec,2,1.40
+1994,St. Catharines-Niagara,Ontario,6,1.44
+1994,St. John's,Newfoundland and Labrador,2,1.12
+1994,Thunder Bay,Ontario,4,3.06
+1994,Toronto,Ontario,82,1.93
+1994,Trois-Rivières,Quebec,2,1.36
+1994,Vancouver,British Columbia,48,2.70
+1994,Victoria,British Columbia,6,1.95
+1994,Windsor,Ontario,4,1.42
+1994,Winnipeg,Manitoba,19,2.82
+1995,Calgary,Alberta,18,2.16
+1995,Edmonton,Alberta,20,2.26
+1995,Greater Sudbury,Ontario,4,2.40
+1995,Halifax,Nova Scotia,6,1.75
+1995,Hamilton,Ontario,19,2.95
+1995,Kitchener-Cambridge-Waterloo,Ontario,3,0.72
+1995,London,Ontario,3,0.73
+1995,Montréal,Quebec,76,2.28
+1995,Rest of Canada,,216,1.95
+1995,Oshawa,Ontario,1,0.37
+1995,Ottawa-Gatineau (Ontario part),Ontario,24,3.11
+1995,Ottawa-Gatineau (Quebec part),Quebec,3,1.19
+1995,Québec,Quebec,4,0.58
+1995,Regina,Saskatchewan,3,1.51
+1995,Saguenay,Quebec,0,0.00
+1995,Saint John,New Brunswick,3,2.32
+1995,Saskatoon,Saskatchewan,3,1.36
+1995,Sherbrooke,Quebec,0,0.00
+1995,St. Catharines-Niagara,Ontario,1,0.24
+1995,St. John's,Newfoundland and Labrador,4,2.24
+1995,Thunder Bay,Ontario,6,4.58
+1995,Toronto,Ontario,73,1.68
+1995,Trois-Rivières,Quebec,2,1.35
+1995,Vancouver,British Columbia,65,3.55
+1995,Victoria,British Columbia,6,1.93
+1995,Windsor,Ontario,8,2.80
+1995,Winnipeg,Manitoba,16,2.36
+1996,Calgary,Alberta,12,1.41
+1996,Edmonton,Alberta,20,2.24
+1996,Greater Sudbury,Ontario,4,2.36
+1996,Halifax,Nova Scotia,5,1.50
+1996,Hamilton,Ontario,10,1.61
+1996,Kitchener-Cambridge-Waterloo,Ontario,6,1.44
+1996,London,Ontario,4,0.89
+1996,Montréal,Quebec,71,2.12
+1996,Rest of Canada,,263,2.35
+1996,Oshawa,Ontario,4,1.46
+1996,Ottawa-Gatineau (Ontario part),Ontario,11,1.33
+1996,Ottawa-Gatineau (Quebec part),Quebec,6,2.41
+1996,Québec,Quebec,14,2.03
+1996,Regina,Saskatchewan,8,3.98
+1996,Saguenay,Quebec,0,0.00
+1996,Saint John,New Brunswick,0,0.00
+1996,Saskatoon,Saskatchewan,4,1.77
+1996,Sherbrooke,Quebec,5,3.41
+1996,St. Catharines-Niagara,Ontario,9,2.17
+1996,St. John's,Newfoundland and Labrador,3,1.72
+1996,Thunder Bay,Ontario,2,1.54
+1996,Toronto,Ontario,79,1.80
+1996,Trois-Rivières,Quebec,3,1.95
+1996,Vancouver,British Columbia,55,2.90
+1996,Victoria,British Columbia,6,1.97
+1996,Windsor,Ontario,3,0.96
+1996,Winnipeg,Manitoba,28,4.19
+1997,Calgary,Alberta,9,1.03
+1997,Edmonton,Alberta,27,2.98
+1997,Greater Sudbury,Ontario,2,1.19
+1997,Halifax,Nova Scotia,10,2.96
+1997,Hamilton,Ontario,11,1.74
+1997,Kitchener-Cambridge-Waterloo,Ontario,3,0.71
+1997,London,Ontario,4,0.88
+1997,Montréal,Quebec,68,2.02
+1997,Rest of Canada,,224,1.99
+1997,Oshawa,Ontario,7,2.50
+1997,Ottawa-Gatineau (Ontario part),Ontario,9,1.08
+1997,Ottawa-Gatineau (Quebec part),Quebec,3,1.17
+1997,Québec,Quebec,9,1.30
+1997,Regina,Saskatchewan,3,1.50
+1997,Saguenay,Quebec,0,0.00
+1997,Saint John,New Brunswick,3,2.41
+1997,Saskatoon,Saskatchewan,8,3.52
+1997,Sherbrooke,Quebec,4,2.75
+1997,St. Catharines-Niagara,Ontario,8,1.92
+1997,St. John's,Newfoundland and Labrador,3,1.73
+1997,Thunder Bay,Ontario,3,2.32
+1997,Toronto,Ontario,78,1.75
+1997,Trois-Rivières,Quebec,4,2.57
+1997,Vancouver,British Columbia,52,2.67
+1997,Victoria,British Columbia,6,1.96
+1997,Windsor,Ontario,8,2.63
+1997,Winnipeg,Manitoba,21,3.14
+1998,Calgary,Alberta,19,2.09
+1998,Edmonton,Alberta,22,2.38
+1998,Greater Sudbury,Ontario,3,1.80
+1998,Halifax,Nova Scotia,12,3.52
+1998,Hamilton,Ontario,6,0.94
+1998,Kitchener-Cambridge-Waterloo,Ontario,7,1.62
+1998,London,Ontario,6,1.31
+1998,Montréal,Quebec,64,1.89
+1998,Rest of Canada,,213,1.88
+1998,Oshawa,Ontario,6,2.09
+1998,Ottawa-Gatineau (Ontario part),Ontario,4,0.51
+1998,Ottawa-Gatineau (Quebec part),Quebec,2,0.77
+1998,Québec,Quebec,15,2.17
+1998,Regina,Saskatchewan,9,4.50
+1998,Saguenay,Quebec,1,0.60
+1998,Saint John,New Brunswick,0,0.00
+1998,Saskatoon,Saskatchewan,7,3.05
+1998,Sherbrooke,Quebec,1,0.69
+1998,St. Catharines-Niagara,Ontario,2,0.48
+1998,St. John's,Newfoundland and Labrador,2,1.16
+1998,Thunder Bay,Ontario,3,2.34
+1998,Toronto,Ontario,73,1.61
+1998,Trois-Rivières,Quebec,0,0.00
+1998,Vancouver,British Columbia,45,2.28
+1998,Victoria,British Columbia,11,3.58
+1998,Windsor,Ontario,8,2.59
+1998,Winnipeg,Manitoba,18,2.69
+1999,Calgary,Alberta,13,1.39
+1999,Edmonton,Alberta,22,2.34
+1999,Greater Sudbury,Ontario,4,2.45
+1999,Halifax,Nova Scotia,7,2.03
+1999,Hamilton,Ontario,16,2.47
+1999,Kitchener-Cambridge-Waterloo,Ontario,2,0.46
+1999,London,Ontario,7,1.48
+1999,Montréal,Quebec,72,2.10
+1999,Rest of Canada,,207,1.84
+1999,Oshawa,Ontario,2,0.68
+1999,Ottawa-Gatineau (Ontario part),Ontario,0,0.00
+1999,Ottawa-Gatineau (Quebec part),Quebec,5,1.92
+1999,Québec,Quebec,12,1.73
+1999,Regina,Saskatchewan,2,1.00
+1999,Saguenay,Quebec,2,1.21
+1999,Saint John,New Brunswick,1,0.68
+1999,Saskatoon,Saskatchewan,4,1.74
+1999,Sherbrooke,Quebec,1,0.69
+1999,St. Catharines-Niagara,Ontario,8,1.90
+1999,St. John's,Newfoundland and Labrador,0,0.00
+1999,Thunder Bay,Ontario,4,3.14
+1999,Toronto,Ontario,60,1.29
+1999,Trois-Rivières,Quebec,0,0.00
+1999,Vancouver,British Columbia,58,2.89
+1999,Victoria,British Columbia,9,2.92
+1999,Windsor,Ontario,7,2.27
+1999,Winnipeg,Manitoba,15,2.23
+2000,Calgary,Alberta,16,1.67
+2000,Edmonton,Alberta,19,1.99
+2000,Greater Sudbury,Ontario,1,0.62
+2000,Halifax,Nova Scotia,8,2.18
+2000,Hamilton,Ontario,9,1.37
+2000,Kitchener-Cambridge-Waterloo,Ontario,8,1.79
+2000,London,Ontario,2,0.44
+2000,Montréal,Quebec,73,2.12
+2000,Rest of Canada,,195,1.72
+2000,Oshawa,Ontario,4,1.34
+2000,Ottawa-Gatineau (Ontario part),Ontario,9,1.09
+2000,Ottawa-Gatineau (Quebec part),Quebec,2,0.76
+2000,Québec,Quebec,12,1.73
+2000,Regina,Saskatchewan,7,3.51
+2000,Saguenay,Quebec,4,2.44
+2000,Saint John,New Brunswick,1,0.68
+2000,Saskatoon,Saskatchewan,7,3.04
+2000,Sherbrooke,Quebec,4,2.76
+2000,St. Catharines-Niagara,Ontario,4,0.94
+2000,St. John's,Newfoundland and Labrador,3,1.73
+2000,Thunder Bay,Ontario,1,0.79
+2000,Toronto,Ontario,81,1.70
+2000,Trois-Rivières,Quebec,4,2.67
+2000,Vancouver,British Columbia,42,2.07
+2000,Victoria,British Columbia,7,2.26
+2000,Windsor,Ontario,6,1.91
+2000,Winnipeg,Manitoba,17,2.51
+2001,Abbotsford-Mission,British Columbia,1,0.65
+2001,Calgary,Alberta,17,1.73
+2001,Edmonton,Alberta,25,2.57
+2001,Greater Sudbury,Ontario,5,3.10
+2001,Halifax,Nova Scotia,3,0.81
+2001,Hamilton,Ontario,12,1.80
+2001,Kingston,Ontario,2,1.33
+2001,Kitchener-Cambridge-Waterloo,Ontario,6,1.31
+2001,London,Ontario,6,1.31
+2001,Montréal,Quebec,77,2.21
+2001,Rest of Canada,,216,1.96
+2001,Oshawa,Ontario,5,1.64
+2001,Ottawa-Gatineau (Ontario part),Ontario,3,0.35
+2001,Ottawa-Gatineau (Quebec part),Quebec,2,0.75
+2001,Québec,Quebec,6,0.86
+2001,Regina,Saskatchewan,7,3.53
+2001,Saguenay,Quebec,1,0.62
+2001,Saint John,New Brunswick,1,0.69
+2001,Saskatoon,Saskatchewan,1,0.42
+2001,Sherbrooke,Quebec,0,0.00
+2001,St. Catharines-Niagara,Ontario,5,1.17
+2001,St. John's,Newfoundland and Labrador,1,0.57
+2001,Thunder Bay,Ontario,3,2.38
+2001,Toronto,Ontario,77,1.57
+2001,Trois-Rivières,Quebec,1,0.69
+2001,Vancouver,British Columbia,44,2.13
+2001,Victoria,British Columbia,4,1.28
+2001,Windsor,Ontario,3,0.94
+2001,Winnipeg,Manitoba,20,2.94
+2002,Abbotsford-Mission,British Columbia,4,2.58
+2002,Calgary,Alberta,15,1.49
+2002,Edmonton,Alberta,27,2.73
+2002,Greater Sudbury,Ontario,2,1.24
+2002,Halifax,Nova Scotia,5,1.34
+2002,Hamilton,Ontario,11,1.63
+2002,Kingston,Ontario,3,1.97
+2002,Kitchener-Cambridge-Waterloo,Ontario,3,0.65
+2002,London,Ontario,4,0.87
+2002,Montréal,Quebec,67,1.88
+2002,Rest of Canada,,197,1.79
+2002,Oshawa,Ontario,3,0.96
+2002,Ottawa-Gatineau (Ontario part),Ontario,8,0.93
+2002,Ottawa-Gatineau (Quebec part),Quebec,6,2.21
+2002,Québec,Quebec,4,0.57
+2002,Regina,Saskatchewan,4,2.02
+2002,Saguenay,Quebec,1,0.67
+2002,Saint John,New Brunswick,2,1.37
+2002,Saskatoon,Saskatchewan,8,3.35
+2002,Sherbrooke,Quebec,1,0.69
+2002,St. Catharines-Niagara,Ontario,8,1.87
+2002,St. John's,Newfoundland and Labrador,1,0.57
+2002,Thunder Bay,Ontario,1,0.80
+2002,Toronto,Ontario,92,1.83
+2002,Trois-Rivières,Quebec,2,1.39
+2002,Vancouver,British Columbia,69,3.28
+2002,Victoria,British Columbia,3,0.95
+2002,Windsor,Ontario,9,2.76
+2002,Winnipeg,Manitoba,22,3.22
+2003,Abbotsford-Mission,British Columbia,8,4.96
+2003,Calgary,Alberta,11,1.07
+2003,Edmonton,Alberta,22,2.20
+2003,Greater Sudbury,Ontario,1,0.62
+2003,Halifax,Nova Scotia,3,0.80
+2003,Hamilton,Ontario,8,1.17
+2003,Kingston,Ontario,5,3.25
+2003,Kitchener-Cambridge-Waterloo,Ontario,1,0.21
+2003,London,Ontario,8,1.72
+2003,Montréal,Quebec,57,1.58
+2003,Rest of Canada,,206,1.87
+2003,Oshawa,Ontario,3,0.94
+2003,Ottawa-Gatineau (Ontario part),Ontario,10,1.15
+2003,Ottawa-Gatineau (Quebec part),Quebec,3,1.08
+2003,Québec,Quebec,4,0.56
+2003,Regina,Saskatchewan,10,5.00
+2003,Saguenay,Quebec,0,0.00
+2003,Saint John,New Brunswick,2,1.38
+2003,Saskatoon,Saskatchewan,8,3.31
+2003,Sherbrooke,Quebec,0,0.00
+2003,St. Catharines-Niagara,Ontario,6,1.39
+2003,St. John's,Newfoundland and Labrador,2,1.13
+2003,Thunder Bay,Ontario,1,0.80
+2003,Toronto,Ontario,95,1.85
+2003,Trois-Rivières,Quebec,0,0.00
+2003,Vancouver,British Columbia,45,2.13
+2003,Victoria,British Columbia,5,1.51
+2003,Windsor,Ontario,9,2.74
+2003,Winnipeg,Manitoba,18,2.61
+2004,Abbotsford-Mission,British Columbia,7,4.40
+2004,Calgary,Alberta,20,1.88
+2004,Edmonton,Alberta,34,3.32
+2004,Greater Sudbury,Ontario,0,0.00
+2004,Halifax,Nova Scotia,9,2.36
+2004,Hamilton,Ontario,9,1.29
+2004,Kingston,Ontario,0,0.00
+2004,Kitchener-Cambridge-Waterloo,Ontario,6,1.25
+2004,London,Ontario,5,1.06
+2004,Montréal,Quebec,63,1.74
+2004,Rest of Canada,,224,2.02
+2004,Oshawa,Ontario,6,1.84
+2004,Ottawa-Gatineau (Ontario part),Ontario,10,1.14
+2004,Ottawa-Gatineau (Quebec part),Quebec,1,0.36
+2004,Québec,Quebec,6,0.84
+2004,Regina,Saskatchewan,10,4.96
+2004,Saguenay,Quebec,2,1.36
+2004,Saint John,New Brunswick,1,0.69
+2004,Saskatoon,Saskatchewan,8,3.27
+2004,Sherbrooke,Quebec,0,0.00
+2004,St. Catharines-Niagara,Ontario,7,1.60
+2004,St. John's,Newfoundland and Labrador,1,0.56
+2004,Thunder Bay,Ontario,0,0.00
+2004,Toronto,Ontario,95,1.84
+2004,Trois-Rivières,Quebec,1,0.69
+2004,Vancouver,British Columbia,57,2.67
+2004,Victoria,British Columbia,5,1.50
+2004,Windsor,Ontario,4,1.20
+2004,Winnipeg,Manitoba,34,4.88
+2005,Abbotsford-Mission,British Columbia,4,2.48
+2005,Calgary,Alberta,25,2.30
+2005,Edmonton,Alberta,44,4.19
+2005,Greater Sudbury,Ontario,2,1.23
+2005,Halifax,Nova Scotia,11,2.88
+2005,Hamilton,Ontario,10,1.42
+2005,Kingston,Ontario,5,3.21
+2005,Kitchener-Cambridge-Waterloo,Ontario,7,1.43
+2005,London,Ontario,14,2.95
+2005,Montréal,Quebec,48,1.31
+2005,Rest of Canada,,236,2.12
+2005,Oshawa,Ontario,1,0.30
+2005,Ottawa-Gatineau (Ontario part),Ontario,12,1.35
+2005,Ottawa-Gatineau (Quebec part),Quebec,3,1.06
+2005,Québec,Quebec,5,0.70
+2005,Regina,Saskatchewan,8,3.96
+2005,Saguenay,Quebec,1,0.68
+2005,Saint John,New Brunswick,0,0.00
+2005,Saskatoon,Saskatchewan,9,3.66
+2005,Sherbrooke,Quebec,0,0.00
+2005,St. Catharines-Niagara,Ontario,14,3.19
+2005,St. John's,Newfoundland and Labrador,2,1.11
+2005,Thunder Bay,Ontario,3,2.37
+2005,Toronto,Ontario,105,2.00
+2005,Trois-Rivières,Quebec,0,0.00
+2005,Vancouver,British Columbia,62,2.87
+2005,Victoria,British Columbia,2,0.59
+2005,Windsor,Ontario,5,1.49
+2005,Winnipeg,Manitoba,26,3.72
+2006,Abbotsford-Mission,British Columbia,3,1.83
+2006,Barrie,Ontario,4,2.09
+2006,Brantford,Ontario,2,1.47
+2006,Calgary,Alberta,27,2.40
+2006,Edmonton,Alberta,39,3.60
+2006,Greater Sudbury,Ontario,2,1.22
+2006,Guelph,Ontario,2,1.67
+2006,Halifax,Nova Scotia,6,1.56
+2006,Hamilton,Ontario,7,1.01
+2006,Kelowna,British Columbia,3,1.80
+2006,Kingston,Ontario,2,1.28
+2006,Kitchener-Cambridge-Waterloo,Ontario,2,0.40
+2006,London,Ontario,7,1.46
+2006,Moncton,New Brunswick,1,0.77
+2006,Montréal,Quebec,52,1.41
+2006,Rest of Canada,,197,1.92
+2006,Oshawa,Ontario,6,1.60
+2006,Ottawa-Gatineau (Ontario part),Ontario,16,1.80
+2006,Ottawa-Gatineau (Quebec part),Quebec,9,3.13
+2006,Peterborough,Ontario,0,0.00
+2006,Québec,Quebec,7,0.97
+2006,Regina,Saskatchewan,12,5.92
+2006,Saguenay,Quebec,0,0.00
+2006,Saint John,New Brunswick,2,1.40
+2006,Saskatoon,Saskatchewan,9,3.62
+2006,Sherbrooke,Quebec,1,0.56
+2006,St. Catharines-Niagara,Ontario,4,0.90
+2006,St. John's,Newfoundland and Labrador,1,0.55
+2006,Thunder Bay,Ontario,2,1.58
+2006,Toronto,Ontario,95,1.79
+2006,Trois-Rivières,Quebec,0,0.00
+2006,Vancouver,British Columbia,56,2.56
+2006,Victoria,British Columbia,4,1.18
+2006,Windsor,Ontario,6,1.79
+2006,Winnipeg,Manitoba,23,3.15
+2007,Abbotsford-Mission,British Columbia,2,1.20
+2007,Barrie,Ontario,3,1.55
+2007,Brantford,Ontario,1,0.73
+2007,Calgary,Alberta,37,3.19
+2007,Edmonton,Alberta,36,3.23
+2007,Greater Sudbury,Ontario,4,2.43
+2007,Guelph,Ontario,1,0.83
+2007,Halifax,Nova Scotia,7,1.81
+2007,Hamilton,Ontario,10,1.43
+2007,Kelowna,British Columbia,3,1.75
+2007,Kingston,Ontario,1,0.64
+2007,Kitchener-Cambridge-Waterloo,Ontario,8,1.59
+2007,London,Ontario,6,1.25
+2007,Moncton,New Brunswick,2,1.52
+2007,Montréal,Quebec,59,1.59
+2007,Rest of Canada,,162,1.57
+2007,Oshawa,Ontario,6,1.58
+2007,Ottawa-Gatineau (Ontario part),Ontario,14,1.56
+2007,Ottawa-Gatineau (Quebec part),Quebec,2,0.68
+2007,Peterborough,Ontario,1,0.84
+2007,Québec,Quebec,0,0.00
+2007,Regina,Saskatchewan,5,2.44
+2007,Saguenay,Quebec,1,0.69
+2007,Saint John,New Brunswick,2,1.39
+2007,Saskatoon,Saskatchewan,9,3.56
+2007,Sherbrooke,Quebec,2,1.11
+2007,St. Catharines-Niagara,Ontario,3,0.68
+2007,St. John's,Newfoundland and Labrador,1,0.54
+2007,Thunder Bay,Ontario,2,1.58
+2007,Toronto,Ontario,112,2.08
+2007,Trois-Rivières,Quebec,4,2.71
+2007,Vancouver,British Columbia,55,2.48
+2007,Victoria,British Columbia,4,1.17
+2007,Windsor,Ontario,4,1.20
+2007,Winnipeg,Manitoba,28,3.75
+2008,Abbotsford-Mission,British Columbia,7,4.15
+2008,Barrie,Ontario,0,0.00
+2008,Brantford,Ontario,2,1.45
+2008,Calgary,Alberta,34,2.86
+2008,Edmonton,Alberta,40,3.50
+2008,Greater Sudbury,Ontario,2,1.21
+2008,Guelph,Ontario,0,0.00
+2008,Halifax,Nova Scotia,7,1.79
+2008,Hamilton,Ontario,6,0.86
+2008,Kelowna,British Columbia,6,3.43
+2008,Kingston,Ontario,1,0.63
+2008,Kitchener-Cambridge-Waterloo,Ontario,4,0.79
+2008,London,Ontario,2,0.41
+2008,Moncton,New Brunswick,0,0.00
+2008,Montréal,Quebec,48,1.28
+2008,Rest of Canada,,203,1.96
+2008,Oshawa,Ontario,6,1.56
+2008,Ottawa-Gatineau (Ontario part),Ontario,11,1.20
+2008,Ottawa-Gatineau (Quebec part),Quebec,4,1.34
+2008,Peterborough,Ontario,1,0.83
+2008,Québec,Quebec,8,1.08
+2008,Regina,Saskatchewan,8,3.85
+2008,Saguenay,Quebec,0,0.00
+2008,Saint John,New Brunswick,1,0.69
+2008,Saskatoon,Saskatchewan,5,1.94
+2008,Sherbrooke,Quebec,0,0.00
+2008,St. Catharines-Niagara,Ontario,6,1.36
+2008,St. John's,Newfoundland and Labrador,1,0.53
+2008,Thunder Bay,Ontario,0,0.00
+2008,Toronto,Ontario,102,1.86
+2008,Trois-Rivières,Quebec,1,0.67
+2008,Vancouver,British Columbia,55,2.44
+2008,Victoria,British Columbia,5,1.45
+2008,Windsor,Ontario,7,2.11
+2008,Winnipeg,Manitoba,31,4.12
+2009,Abbotsford-Mission,British Columbia,9,5.27
+2009,Barrie,Ontario,1,0.51
+2009,Brantford,Ontario,2,1.44
+2009,Calgary,Alberta,25,2.04
+2009,Edmonton,Alberta,30,2.57
+2009,Greater Sudbury,Ontario,4,2.42
+2009,Guelph,Ontario,1,0.81
+2009,Halifax,Nova Scotia,12,3.05
+2009,Hamilton,Ontario,8,1.13
+2009,Kelowna,British Columbia,3,1.68
+2009,Kingston,Ontario,4,2.51
+2009,Kitchener-Cambridge-Waterloo,Ontario,4,0.78
+2009,London,Ontario,3,0.62
+2009,Moncton,New Brunswick,2,1.48
+2009,Montréal,Quebec,44,1.16
+2009,Rest of Canada,,219,2.10
+2009,Oshawa,Ontario,6,1.51
+2009,Ottawa-Gatineau (Ontario part),Ontario,10,1.08
+2009,Ottawa-Gatineau (Quebec part),Quebec,2,0.66
+2009,Peterborough,Ontario,1,0.83
+2009,Québec,Quebec,2,0.27
+2009,Regina,Saskatchewan,4,1.88
+2009,Saguenay,Quebec,4,2.74
+2009,Saint John,New Brunswick,2,1.37
+2009,Saskatoon,Saskatchewan,6,2.27
+2009,Sherbrooke,Quebec,1,0.54
+2009,St. Catharines-Niagara,Ontario,5,1.13
+2009,St. John's,Newfoundland and Labrador,0,0.00
+2009,Thunder Bay,Ontario,6,5.01
+2009,Toronto,Ontario,88,1.59
+2009,Trois-Rivières,Quebec,3,2.00
+2009,Vancouver,British Columbia,60,2.61
+2009,Victoria,British Columbia,3,0.86
+2009,Windsor,Ontario,5,1.52
+2009,Winnipeg,Manitoba,32,4.22
+2010,Abbotsford-Mission,British Columbia,4,2.31
+2010,Barrie,Ontario,2,1.00
+2010,Brantford,Ontario,1,0.72
+2010,Calgary,Alberta,15,1.20
+2010,Edmonton,Alberta,31,2.60
+2010,Greater Sudbury,Ontario,4,2.43
+2010,Guelph,Ontario,0,0.00
+2010,Halifax,Nova Scotia,12,3.01
+2010,Hamilton,Ontario,11,1.55
+2010,Kelowna,British Columbia,3,1.65
+2010,Kingston,Ontario,3,1.86
+2010,Kitchener-Cambridge-Waterloo,Ontario,4,0.77
+2010,London,Ontario,9,1.84
+2010,Moncton,New Brunswick,3,2.18
+2010,Montréal,Quebec,51,1.33
+2010,Rest of Canada,,198,1.89
+2010,Oshawa,Ontario,8,2.02
+2010,Ottawa-Gatineau (Ontario part),Ontario,13,1.39
+2010,Ottawa-Gatineau (Quebec part),Quebec,1,0.32
+2010,Peterborough,Ontario,2,1.65
+2010,Québec,Quebec,7,0.92
+2010,Regina,Saskatchewan,8,3.70
+2010,Saguenay,Quebec,0,0.00
+2010,Saint John,New Brunswick,2,1.37
+2010,Saskatoon,Saskatchewan,11,4.05
+2010,Sherbrooke,Quebec,1,0.53
+2010,St. Catharines-Niagara,Ontario,4,0.91
+2010,St. John's,Newfoundland and Labrador,2,1.02
+2010,Thunder Bay,Ontario,5,4.17
+2010,Toronto,Ontario,80,1.42
+2010,Trois-Rivières,Quebec,0,0.00
+2010,Vancouver,British Columbia,36,1.54
+2010,Victoria,British Columbia,5,1.42
+2010,Windsor,Ontario,0,0.00
+2010,Winnipeg,Manitoba,22,2.87
+2011,Abbotsford-Mission,British Columbia,1,0.57
+2011,Barrie,Ontario,2,0.98
+2011,Brantford,Ontario,2,1.42
+2011,Calgary,Alberta,14,1.10
+2011,Edmonton,Alberta,53,4.37
+2011,Greater Sudbury,Ontario,0,0.00
+2011,Guelph,Ontario,1,0.80
+2011,Halifax,Nova Scotia,18,4.48
+2011,Hamilton,Ontario,6,0.84
+2011,Kelowna,British Columbia,2,1.10
+2011,Kingston,Ontario,0,0.00
+2011,Kitchener-Cambridge-Waterloo,Ontario,7,1.34
+2011,London,Ontario,9,1.83
+2011,Moncton,New Brunswick,0,0.00
+2011,Montréal,Quebec,54,1.39
+2011,Rest of Canada,,212,2.02
+2011,Oshawa,Ontario,2,0.51
+2011,Ottawa-Gatineau (Ontario part),Ontario,11,1.16
+2011,Ottawa-Gatineau (Quebec part),Quebec,5,1.58
+2011,Peterborough,Ontario,3,2.48
+2011,Québec,Quebec,3,0.39
+2011,Regina,Saskatchewan,7,3.17
+2011,Saguenay,Quebec,1,0.60
+2011,Saint John,New Brunswick,3,2.04
+2011,Saskatoon,Saskatchewan,6,2.16
+2011,Sherbrooke,Quebec,1,0.53
+2011,St. Catharines-Niagara,Ontario,3,0.68
+2011,St. John's,Newfoundland and Labrador,4,2.00
+2011,Thunder Bay,Ontario,4,3.33
+2011,Toronto,Ontario,85,1.48
+2011,Trois-Rivières,Quebec,1,0.66
+2011,Vancouver,British Columbia,43,1.81
+2011,Victoria,British Columbia,6,1.70
+2011,Windsor,Ontario,1,0.30
+2011,Winnipeg,Manitoba,39,5.03
+2012,Abbotsford-Mission,British Columbia,4,2.27
+2012,Barrie,Ontario,2,0.97
+2012,Brantford,Ontario,0,0.00
+2012,Calgary,Alberta,20,1.53
+2012,Edmonton,Alberta,33,2.66
+2012,Greater Sudbury,Ontario,1,0.61
+2012,Guelph,Ontario,1,0.78
+2012,Halifax,Nova Scotia,12,2.97
+2012,Hamilton,Ontario,6,0.83
+2012,Kelowna,British Columbia,3,1.62
+2012,Kingston,Ontario,0,0.00
+2012,Kitchener-Cambridge-Waterloo,Ontario,4,0.76
+2012,London,Ontario,8,1.62
+2012,Moncton,New Brunswick,0,0.00
+2012,Montréal,Quebec,47,1.20
+2012,Rest of Canada,,190,1.80
+2012,Oshawa,Ontario,5,1.27
+2012,Ottawa-Gatineau (Ontario part),Ontario,7,0.73
+2012,Ottawa-Gatineau (Quebec part),Quebec,6,1.88
+2012,Peterborough,Ontario,2,1.65
+2012,Québec,Quebec,6,0.77
+2012,Regina,Saskatchewan,7,3.08
+2012,Saguenay,Quebec,4,2.38
+2012,Saint John,New Brunswick,2,1.36
+2012,Saskatoon,Saskatchewan,6,2.09
+2012,Sherbrooke,Quebec,1,0.52
+2012,St. Catharines-Niagara,Ontario,3,0.67
+2012,St. John's,Newfoundland and Labrador,0,0.00
+2012,Thunder Bay,Ontario,7,5.82
+2012,Toronto,Ontario,80,1.38
+2012,Trois-Rivières,Quebec,2,1.31
+2012,Vancouver,British Columbia,38,1.57
+2012,Victoria,British Columbia,4,1.11
+2012,Windsor,Ontario,3,0.91
+2012,Winnipeg,Manitoba,34,4.31
+2013,Abbotsford-Mission,British Columbia,3,1.68
+2013,Barrie,Ontario,3,1.42
+2013,Brantford,Ontario,1,0.71
+2013,Calgary,Alberta,25,1.84
+2013,Edmonton,Alberta,27,2.11
+2013,Greater Sudbury,Ontario,1,0.60
+2013,Guelph,Ontario,0,0.00
+2013,Halifax,Nova Scotia,6,1.48
+2013,Hamilton,Ontario,14,1.92
+2013,Kelowna,British Columbia,3,1.60
+2013,Kingston,Ontario,1,0.62
+2013,Kitchener-Cambridge-Waterloo,Ontario,8,1.50
+2013,London,Ontario,10,2.01
+2013,Moncton,New Brunswick,0,0.00
+2013,Montréal,Quebec,43,1.09
+2013,Rest of Canada,,164,1.55
+2013,Oshawa,Ontario,5,1.20
+2013,Ottawa-Gatineau (Ontario part),Ontario,9,0.93
+2013,Ottawa-Gatineau (Quebec part),Quebec,5,1.56
+2013,Peterborough,Ontario,0,0.00
+2013,Québec,Quebec,3,0.38
+2013,Regina,Saskatchewan,10,4.29
+2013,Saguenay,Quebec,0,0.00
+2013,Saint John,New Brunswick,2,1.37
+2013,Saskatoon,Saskatchewan,5,1.70
+2013,Sherbrooke,Quebec,0,0.00
+2013,St. Catharines-Niagara,Ontario,6,1.34
+2013,St. John's,Newfoundland and Labrador,3,1.48
+2013,Thunder Bay,Ontario,3,2.45
+2013,Toronto,Ontario,80,1.36
+2013,Trois-Rivières,Quebec,1,0.65
+2013,Vancouver,British Columbia,41,1.67
+2013,Victoria,British Columbia,0,0.00
+2013,Windsor,Ontario,2,0.60
+2013,Winnipeg,Manitoba,27,3.38
+2014,Abbotsford-Mission,British Columbia,4,2.22
+2014,Barrie,Ontario,1,0.47
+2014,Brantford,Ontario,0,0.00
+2014,Calgary,Alberta,32,2.29
+2014,Edmonton,Alberta,40,3.03
+2014,Greater Sudbury,Ontario,1,0.60
+2014,Guelph,Ontario,3,2.29
+2014,Halifax,Nova Scotia,5,1.23
+2014,Hamilton,Ontario,9,1.22
+2014,Kelowna,British Columbia,3,1.56
+2014,Kingston,Ontario,0,0.00
+2014,Kitchener-Cambridge-Waterloo,Ontario,3,0.56
+2014,London,Ontario,4,0.80
+2014,Moncton,New Brunswick,4,2.58
+2014,Montréal,Quebec,38,0.95
+2014,Rest of Canada,,162,1.52
+2014,Oshawa,Ontario,3,0.72
+2014,Ottawa-Gatineau (Ontario part),Ontario,7,0.71
+2014,Ottawa-Gatineau (Quebec part),Quebec,5,1.55
+2014,Peterborough,Ontario,1,0.82
+2014,Québec,Quebec,4,0.51
+2014,Regina,Saskatchewan,5,2.10
+2014,Saguenay,Quebec,0,0.00
+2014,Saint John,New Brunswick,3,2.34
+2014,Saskatoon,Saskatchewan,8,2.66
+2014,Sherbrooke,Quebec,0,0.00
+2014,St. Catharines-Niagara,Ontario,4,0.89
+2014,St. John's,Newfoundland and Labrador,1,0.49
+2014,Thunder Bay,Ontario,11,8.99
+2014,Toronto,Ontario,80,1.35
+2014,Trois-Rivières,Quebec,4,2.60
+2014,Vancouver,British Columbia,46,1.83
+2014,Victoria,British Columbia,4,1.08
+2014,Windsor,Ontario,3,0.90
+2014,Winnipeg,Manitoba,27,3.43
+2015,Abbotsford-Mission,British Columbia,3,1.63
+2015,Barrie,Ontario,3,1.39
+2015,Brantford,Ontario,0,0.00
+2015,Calgary,Alberta,40,2.80
+2015,Edmonton,Alberta,38,2.83
+2015,Greater Sudbury,Ontario,2,1.21
+2015,Guelph,Ontario,2,1.51
+2015,Halifax,Nova Scotia,8,1.96
+2015,Hamilton,Ontario,6,0.81
+2015,Kelowna,British Columbia,3,1.52
+2015,Kingston,Ontario,3,1.84
+2015,Kitchener-Cambridge-Waterloo,Ontario,6,1.11
+2015,London,Ontario,8,1.59
+2015,Moncton,New Brunswick,2,1.29
+2015,Montréal,Quebec,47,1.18
+2015,Rest of Canada,,222,2.07
+2015,Oshawa,Ontario,6,1.40
+2015,Ottawa-Gatineau (Ontario part),Ontario,7,0.71
+2015,Ottawa-Gatineau (Quebec part),Quebec,1,0.31
+2015,Peterborough,Ontario,1,0.82
+2015,Québec,Quebec,2,0.25
+2015,Regina,Saskatchewan,9,3.73
+2015,Saguenay,Quebec,1,0.60
+2015,Saint John,New Brunswick,3,2.34
+2015,Saskatoon,Saskatchewan,12,3.93
+2015,Sherbrooke,Quebec,1,0.51
+2015,St. Catharines-Niagara,Ontario,7,1.54
+2015,St. John's,Newfoundland and Labrador,2,0.97
+2015,Thunder Bay,Ontario,3,2.46
+2015,Toronto,Ontario,80,1.34
+2015,Trois-Rivières,Quebec,2,1.30
+2015,Vancouver,British Columbia,47,1.85
+2015,Victoria,British Columbia,8,2.13
+2015,Windsor,Ontario,6,1.79
+2015,Winnipeg,Manitoba,22,2.74
+2016,Abbotsford-Mission,British Columbia,6,3.18
+2016,Barrie,Ontario,2,0.91
+2016,Belleville-Quinte West,Ontario,1,0.99
+2016,Brantford,Ontario,4,2.76
+2016,Calgary,Alberta,33,2.27
+2016,Edmonton,Alberta,47,3.43
+2016,Greater Sudbury,Ontario,0,0.00
+2016,Guelph,Ontario,1,0.73
+2016,Halifax,Nova Scotia,12,2.90
+2016,Hamilton,Ontario,12,1.62
+2016,Kelowna,British Columbia,7,3.46
+2016,Kingston,Ontario,0,0.00
+2016,Kitchener-Cambridge-Waterloo,Ontario,6,1.08
+2016,Lethbridge,Alberta,4,3.34
+2016,London,Ontario,8,1.56
+2016,Moncton,New Brunswick,1,0.63
+2016,Montréal,Quebec,42,1.02
+2016,Rest of Canada,,194,1.86
+2016,Oshawa,Ontario,5,1.15
+2016,Ottawa-Gatineau (Ontario part),Ontario,24,2.34
+2016,Ottawa-Gatineau (Quebec part),Quebec,3,0.91
+2016,Peterborough,Ontario,2,1.61
+2016,Québec,Quebec,1,0.13
+2016,Regina,Saskatchewan,9,3.64
+2016,Saguenay,Quebec,2,1.19
+2016,Saint John,New Brunswick,3,2.33
+2016,Saskatoon,Saskatchewan,10,3.18
+2016,Sherbrooke,Quebec,2,1.01
+2016,St. Catharines-Niagara,Ontario,1,0.22
+2016,St. John's,Newfoundland and Labrador,4,1.92
+2016,Thunder Bay,Ontario,8,6.56
+2016,Toronto,Ontario,95,1.56
+2016,Trois-Rivières,Quebec,0,0.00
+2016,Vancouver,British Columbia,42,1.62
+2016,Victoria,British Columbia,1,0.26
+2016,Windsor,Ontario,3,0.88
+2016,Winnipeg,Manitoba,25,3.17
+2017,Abbotsford-Mission,British Columbia,9,4.68
+2017,Barrie,Ontario,5,2.23
+2017,Belleville-Quinte West,Ontario,0,0.00
+2017,Brantford,Ontario,5,3.40
+2017,Calgary,Alberta,31,2.11
+2017,Edmonton,Alberta,49,3.51
+2017,Greater Sudbury,Ontario,1,0.60
+2017,Guelph,Ontario,1,0.72
+2017,Halifax,Nova Scotia,8,1.90
+2017,Hamilton,Ontario,11,1.46
+2017,Kelowna,British Columbia,6,2.89
+2017,Kingston,Ontario,1,0.60
+2017,Kitchener-Cambridge-Waterloo,Ontario,5,0.88
+2017,Lethbridge,Alberta,2,1.65
+2017,London,Ontario,7,1.33
+2017,Moncton,New Brunswick,1,0.63
+2017,Montréal,Quebec,46,1.10
+2017,Rest of Canada,,242,2.30
+2017,Oshawa,Ontario,9,1.99
+2017,Ottawa-Gatineau (Ontario part),Ontario,14,1.34
+2017,Ottawa-Gatineau (Quebec part),Quebec,1,0.30
+2017,Peterborough,Ontario,1,0.79
+2017,Québec,Quebec,10,1.25
+2017,Regina,Saskatchewan,9,3.58
+2017,Saguenay,Quebec,0,0.00
+2017,Saint John,New Brunswick,1,0.77
+2017,Saskatoon,Saskatchewan,5,1.56
+2017,Sherbrooke,Quebec,1,0.50
+2017,St. Catharines-Niagara,Ontario,3,0.64
+2017,St. John's,Newfoundland and Labrador,3,1.43
+2017,Thunder Bay,Ontario,7,5.68
+2017,Toronto,Ontario,91,1.48
+2017,Trois-Rivières,Quebec,1,0.64
+2017,Vancouver,British Columbia,52,1.98
+2017,Victoria,British Columbia,5,1.28
+2017,Windsor,Ontario,3,0.87
+2017,Winnipeg,Manitoba,24,2.99
+2018,Abbotsford-Mission,British Columbia,6,3.06
+2018,Barrie,Ontario,0,0.00
+2018,Belleville-Quinte West,Ontario,1,0.89
+2018,Brantford,Ontario,5,3.35
+2018,Calgary,Alberta,20,1.34
+2018,Edmonton,Alberta,38,2.68
+2018,Greater Sudbury,Ontario,1,0.59
+2018,Guelph,Ontario,1,0.71
+2018,Halifax,Nova Scotia,7,1.63
+2018,Hamilton,Ontario,9,1.19
+2018,Kelowna,British Columbia,3,1.41
+2018,Kingston,Ontario,4,2.33
+2018,Kitchener-Cambridge-Waterloo,Ontario,7,1.21
+2018,Lethbridge,Alberta,0,0.00
+2018,London,Ontario,6,1.11
+2018,Moncton,New Brunswick,2,1.24
+2018,Montréal,Quebec,47,1.11
+2018,Rest of Canada,,215,2.03
+2018,Oshawa,Ontario,8,1.72
+2018,Ottawa-Gatineau (Ontario part),Ontario,17,1.59
+2018,Ottawa-Gatineau (Quebec part),Quebec,4,1.19
+2018,Peterborough,Ontario,1,0.77
+2018,Québec,Quebec,3,0.37
+2018,Regina,Saskatchewan,8,3.13
+2018,Saguenay,Quebec,1,0.60
+2018,Saint John,New Brunswick,1,0.77
+2018,Saskatoon,Saskatchewan,8,2.46
+2018,Sherbrooke,Quebec,4,1.97
+2018,St. Catharines-Niagara,Ontario,2,0.42
+2018,St. John's,Newfoundland and Labrador,1,0.47
+2018,Thunder Bay,Ontario,8,6.35
+2018,Toronto,Ontario,145,2.32
+2018,Trois-Rivières,Quebec,2,1.28
+2018,Vancouver,British Columbia,47,1.76
+2018,Victoria,British Columbia,2,0.50
+2018,Windsor,Ontario,10,2.84
+2018,Winnipeg,Manitoba,22,2.70
+2019,Abbotsford-Mission,British Columbia,1,0.50
+2019,Barrie,Ontario,3,1.17
+2019,Belleville-Quinte West,Ontario,4,3.50
+2019,Brantford,Ontario,4,2.63
+2019,Calgary,Alberta,24,1.58
+2019,Edmonton,Alberta,32,2.21
+2019,Greater Sudbury,Ontario,3,1.76
+2019,Guelph,Ontario,0,0.00
+2019,Halifax,Nova Scotia,3,0.68
+2019,Hamilton,Ontario,13,1.69
+2019,Kelowna,British Columbia,1,0.46
+2019,Kingston,Ontario,3,1.72
+2019,Kitchener-Cambridge-Waterloo,Ontario,5,0.84
+2019,Lethbridge,Alberta,0,0.00
+2019,London,Ontario,5,0.91
+2019,Moncton,New Brunswick,5,3.04
+2019,Montréal,Quebec,45,1.04
+2019,Rest of Canada,,246,2.31
+2019,Oshawa,Ontario,6,1.26
+2019,Ottawa-Gatineau (Ontario part),Ontario,13,1.19
+2019,Ottawa-Gatineau (Quebec part),Quebec,3,0.88
+2019,Peterborough,Ontario,1,0.77
+2019,Québec,Quebec,5,0.61
+2019,Regina,Saskatchewan,8,3.09
+2019,Saguenay,Quebec,0,0.00
+2019,Saint John,New Brunswick,3,2.29
+2019,Saskatoon,Saskatchewan,16,4.85
+2019,Sherbrooke,Quebec,1,0.48
+2019,St. Catharines-Niagara,Ontario,6,1.24
+2019,St. John's,Newfoundland and Labrador,4,1.88
+2019,Thunder Bay,Ontario,7,5.51
+2019,Toronto,Ontario,129,2.03
+2019,Trois-Rivières,Quebec,0,0.00
+2019,Vancouver,British Columbia,42,1.55
+2019,Victoria,British Columbia,2,0.49
+2019,Windsor,Ontario,6,1.67
+2019,Winnipeg,Manitoba,44,5.32
+2020,Abbotsford-Mission,British Columbia,3,1.48
+2020,Barrie,Ontario,0,0.00
+2020,Belleville-Quinte West,Ontario,2,1.72
+2020,Brantford,Ontario,5,3.23
+2020,Calgary,Alberta,38,2.48
+2020,Edmonton,Alberta,49,3.34
+2020,Greater Sudbury,Ontario,5,2.91
+2020,Guelph,Ontario,3,2.02
+2020,Halifax,Nova Scotia,9,2.00
+2020,Hamilton,Ontario,18,2.29
+2020,Kelowna,British Columbia,3,1.33
+2020,Kingston,Ontario,3,1.70
+2020,Kitchener-Cambridge-Waterloo,Ontario,8,1.32
+2020,Lethbridge,Alberta,3,2.38
+2020,London,Ontario,8,1.43
+2020,Moncton,New Brunswick,2,1.19
+2020,Montréal,Quebec,43,0.99
+2020,Rest of Canada,,281,2.61
+2020,Oshawa,Ontario,10,2.03
+2020,Ottawa-Gatineau (Ontario part),Ontario,10,0.90
+2020,Ottawa-Gatineau (Quebec part),Quebec,7,2.03
+2020,Peterborough,Ontario,3,2.28
+2020,Québec,Quebec,7,0.85
+2020,Regina,Saskatchewan,12,4.62
+2020,Saguenay,Quebec,0,0.00
+2020,Saint John,New Brunswick,1,0.76
+2020,Saskatoon,Saskatchewan,14,4.19
+2020,Sherbrooke,Quebec,1,0.48
+2020,St. Catharines-Niagara,Ontario,5,1.02
+2020,St. John's,Newfoundland and Labrador,2,0.94
+2020,Thunder Bay,Ontario,9,7.05
+2020,Toronto,Ontario,103,1.61
+2020,Trois-Rivières,Quebec,2,1.25
+2020,Vancouver,British Columbia,46,1.67
+2020,Victoria,British Columbia,6,1.46
+2020,Windsor,Ontario,5,1.38
+2020,Winnipeg,Manitoba,41,4.92
+2021,Abbotsford-Mission,British Columbia,5,2.45
+2021,Barrie,Ontario,2,0.75
+2021,Belleville-Quinte West,Ontario,2,1.70
+2021,Brantford,Ontario,5,3.17
+2021,Calgary,Alberta,23,1.49
+2021,Chilliwack,British Columbia,4,3.34
+2021,Drummondville,Quebec,0,0.00
+2021,Edmonton,Alberta,51,3.45
+2021,Fredericton,New Brunswick,1,0.84
+2021,Greater Sudbury,Ontario,6,3.30
+2021,Guelph,Ontario,0,0.00
+2021,Halifax,Nova Scotia,11,2.28
+2021,Hamilton,Ontario,20,2.54
+2021,Kamloops,British Columbia,2,1.71
+2021,Kelowna,British Columbia,4,1.73
+2021,Kingston,Ontario,4,2.25
+2021,Kitchener-Cambridge-Waterloo,Ontario,2,0.33
+2021,Lethbridge,Alberta,1,0.78
+2021,London,Ontario,16,2.81
+2021,Moncton,New Brunswick,2,1.17
+2021,Montréal,Quebec,48,1.10
+2021,Nanaimo,British Columbia,5,4.16
+2021,Rest of Canada,,265,2.66
+2021,Oshawa,Ontario,13,2.52
+2021,Ottawa-Gatineau (Ontario part),Ontario,16,1.36
+2021,Ottawa-Gatineau (Quebec part),Quebec,4,1.15
+2021,Peterborough,Ontario,2,1.51
+2021,Québec,Quebec,5,0.60
+2021,Red Deer,Alberta,5,4.79
+2021,Regina,Saskatchewan,16,6.17
+2021,Saguenay,Quebec,1,0.59
+2021,Saint John,New Brunswick,1,0.75
+2021,Saskatoon,Saskatchewan,8,2.39
+2021,Sherbrooke,Quebec,2,0.94
+2021,St. Catharines-Niagara,Ontario,6,1.21
+2021,St. John's,Newfoundland and Labrador,4,1.87
+2021,Thunder Bay,Ontario,6,4.72
+2021,Toronto,Ontario,118,1.85
+2021,Trois-Rivières,Quebec,0,0.00
+2021,Vancouver,British Columbia,60,2.16
+2021,Victoria,British Columbia,5,1.20
+2021,Windsor,Ontario,10,2.27
+2021,Winnipeg,Manitoba,41,4.89
+2022,Abbotsford-Mission,British Columbia,10,4.82
+2022,Barrie,Ontario,5,1.82
+2022,Belleville-Quinte West,Ontario,1,0.83
+2022,Brantford,Ontario,7,4.30
+2022,Calgary,Alberta,30,1.89
+2022,Chilliwack,British Columbia,3,2.45
+2022,Drummondville,Quebec,0,0.00
+2022,Edmonton,Alberta,36,2.39
+2022,Fredericton,New Brunswick,1,0.83
+2022,Greater Sudbury,Ontario,11,5.96
+2022,Guelph,Ontario,2,1.31
+2022,Halifax,Nova Scotia,11,2.21
+2022,Hamilton,Ontario,5,0.63
+2022,Kamloops,British Columbia,3,2.51
+2022,Kelowna,British Columbia,8,3.36
+2022,Kingston,Ontario,8,4.39
+2022,Kitchener-Cambridge-Waterloo,Ontario,7,1.09
+2022,Lethbridge,Alberta,3,2.30
+2022,London,Ontario,7,1.19
+2022,Moncton,New Brunswick,2,1.13
+2022,Montréal,Quebec,67,1.52
+2022,Nanaimo,British Columbia,4,3.26
+2022,Rest of Canada,,290,2.87
+2022,Oshawa,Ontario,14,2.68
+2022,Ottawa-Gatineau (Ontario part),Ontario,16,1.33
+2022,Ottawa-Gatineau (Quebec part),Quebec,2,0.57
+2022,Peterborough,Ontario,3,2.22
+2022,Québec,Quebec,5,0.59
+2022,Red Deer,Alberta,4,3.80
+2022,Regina,Saskatchewan,8,3.07
+2022,Saguenay,Quebec,2,1.17
+2022,Saint John,New Brunswick,2,1.48
+2022,Saskatoon,Saskatchewan,16,4.67
+2022,Sherbrooke,Quebec,0,0.00
+2022,St. Catharines-Niagara,Ontario,9,1.77
+2022,St. John's,Newfoundland and Labrador,2,0.92
+2022,Thunder Bay,Ontario,15,11.74
+2022,Toronto,Ontario,131,2.01
+2022,Trois-Rivières,Quebec,3,1.83
+2022,Vancouver,British Columbia,73,2.56
+2022,Victoria,British Columbia,5,1.17
+2022,Windsor,Ontario,4,0.88
+2022,Winnipeg,Manitoba,53,6.21
+2023,Abbotsford-Mission,British Columbia,4,1.87
+2023,Barrie,Ontario,1,0.35
+2023,Belleville-Quinte West,Ontario,2,1.64
+2023,Brantford,Ontario,0,0.00
+2023,Calgary,Alberta,25,1.49
+2023,Chilliwack,British Columbia,6,4.82
+2023,Drummondville,Quebec,0,0.00
+2023,Edmonton,Alberta,49,3.13
+2023,Fredericton,New Brunswick,1,0.81
+2023,Greater Sudbury,Ontario,5,2.64
+2023,Guelph,Ontario,4,2.56
+2023,Halifax,Nova Scotia,8,1.55
+2023,Hamilton,Ontario,11,1.35
+2023,Kamloops,British Columbia,4,3.27
+2023,Kelowna,British Columbia,5,2.04
+2023,Kingston,Ontario,0,0.00
+2023,Kitchener-Cambridge-Waterloo,Ontario,5,0.74
+2023,Lethbridge,Alberta,1,0.75
+2023,London,Ontario,8,1.31
+2023,Moncton,New Brunswick,5,2.68
+2023,Montréal,Quebec,56,1.24
+2023,Nanaimo,British Columbia,3,2.40
+2023,Rest of Canada,,279,2.73
+2023,Oshawa,Ontario,9,1.65
+2023,Ottawa-Gatineau (Ontario part),Ontario,18,1.45
+2023,Ottawa-Gatineau (Quebec part),Quebec,5,1.41
+2023,Peterborough,Ontario,4,2.87
+2023,Québec,Quebec,9,1.05
+2023,Red Deer,Alberta,1,0.92
+2023,Regina,Saskatchewan,10,3.68
+2023,Saguenay,Quebec,0,0.00
+2023,Saint John,New Brunswick,2,1.45
+2023,Saskatoon,Saskatchewan,13,3.63
+2023,Sherbrooke,Quebec,2,0.91
+2023,St. Catharines-Niagara,Ontario,12,2.29
+2023,St. John's,Newfoundland and Labrador,3,1.34
+2023,Thunder Bay,Ontario,7,5.40
+2023,Toronto,Ontario,119,1.77
+2023,Trois-Rivières,Quebec,1,0.60
+2023,Vancouver,British Columbia,48,1.62
+2023,Victoria,British Columbia,2,0.46
+2023,Windsor,Ontario,5,1.06
+2023,Winnipeg,Manitoba,46,5.16
+2024,Abbotsford-Mission,British Columbia,4,1.83
+2024,Barrie,Ontario,2,0.68
+2024,Belleville-Quinte West,Ontario,3,2.42
+2024,Brantford,Ontario,4,2.29
+2024,Calgary,Alberta,23,1.29
+2024,Chilliwack,British Columbia,6,4.65
+2024,Drummondville,Quebec,0,0.00
+2024,Edmonton,Alberta,36,2.18
+2024,Fredericton,New Brunswick,5,3.79
+2024,Greater Sudbury,Ontario,2,1.02
+2024,Guelph,Ontario,3,1.88
+2024,Halifax,Nova Scotia,11,2.05
+2024,Hamilton,Ontario,11,1.32
+2024,Kamloops,British Columbia,1,0.81
+2024,Kelowna,British Columbia,2,0.80
+2024,Kingston,Ontario,6,3.16
+2024,Kitchener-Cambridge-Waterloo,Ontario,5,0.70
+2024,Lethbridge,Alberta,1,0.72
+2024,London,Ontario,10,1.59
+2024,Moncton,New Brunswick,1,0.50
+2024,Montréal,Quebec,58,1.26
+2024,Nanaimo,British Columbia,2,1.57
+2024,Rest of Canada,,275,2.65
+2024,Oshawa,Ontario,11,1.95
+2024,Ottawa-Gatineau (Ontario part),Ontario,27,2.10
+2024,Ottawa-Gatineau (Quebec part),Quebec,5,1.38
+2024,Peterborough,Ontario,2,1.37
+2024,Québec,Quebec,3,0.34
+2024,Red Deer,Alberta,2,1.77
+2024,Regina,Saskatchewan,6,2.11
+2024,Saguenay,Quebec,2,1.14
+2024,Saint John,New Brunswick,3,2.11
+2024,Saskatoon,Saskatchewan,14,3.74
+2024,Sherbrooke,Quebec,3,1.34
+2024,St. Catharines-Niagara,Ontario,15,2.77
+2024,St. John's,Newfoundland and Labrador,2,0.86
+2024,Thunder Bay,Ontario,8,6.08
+2024,Toronto,Ontario,133,1.90
+2024,Trois-Rivières,Quebec,1,0.59
+2024,Vancouver,British Columbia,38,1.23
+2024,Victoria,British Columbia,2,0.45
+2024,Windsor,Ontario,6,1.24
+2024,Winnipeg,Manitoba,43,4.67
+2025,Abbotsford-Mission,British Columbia,8,3.58
+2025,Barrie,Ontario,5,1.66
+2025,Belleville-Quinte West,Ontario,1,0.80
+2025,Brantford,Ontario,4,2.25
+2025,Calgary,Alberta,15,0.82
+2025,Chilliwack,British Columbia,3,2.28
+2025,Drummondville,Quebec,0,0.00
+2025,Edmonton,Alberta,32,1.88
+2025,Fredericton,New Brunswick,2,1.47
+2025,Greater Sudbury,Ontario,8,4.05
+2025,Guelph,Ontario,1,0.62
+2025,Halifax,Nova Scotia,11,2.02
+2025,Hamilton,Ontario,8,0.95
+2025,Kamloops,British Columbia,4,3.22
+2025,Kelowna,British Columbia,4,1.58
+2025,Kingston,Ontario,4,2.10
+2025,Kitchener-Cambridge-Waterloo,Ontario,4,0.56
+2025,Lethbridge,Alberta,2,1.41
+2025,London,Ontario,7,1.10
+2025,Moncton,New Brunswick,1,0.49
+2025,Montréal,Quebec,52,1.12
+2025,Nanaimo,British Columbia,2,1.55
+2025,Rest of Canada,,255,2.44
+2025,Oshawa,Ontario,9,1.63
+2025,Ottawa-Gatineau (Ontario part),Ontario,21,1.59
+2025,Ottawa-Gatineau (Quebec part),Quebec,1,0.27
+2025,Peterborough,Ontario,4,2.72
+2025,Québec,Quebec,4,0.45
+2025,Red Deer,Alberta,2,1.73
+2025,Regina,Saskatchewan,10,3.45
+2025,Saguenay,Quebec,0,0.00
+2025,Saint John,New Brunswick,7,4.87
+2025,Saskatoon,Saskatchewan,8,2.09
+2025,Sherbrooke,Quebec,3,1.33
+2025,St. Catharines-Niagara,Ontario,8,1.45
+2025,St. John's,Newfoundland and Labrador,8,3.41
+2025,Thunder Bay,Ontario,8,6.06
+2025,Toronto,Ontario,64,0.91
+2025,Trois-Rivières,Quebec,1,0.58
+2025,Vancouver,British Columbia,47,1.52
+2025,Victoria,British Columbia,4,0.90
+2025,Windsor,Ontario,7,1.43
+2025,Winnipeg,Manitoba,23,2.48

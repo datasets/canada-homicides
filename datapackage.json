@@ -1,0 +1,567 @@
+{
+  "name": "canada-homicides",
+  "title": "Homicide Rates in Canada by Province and City",
+  "description": "Homicides in Canada and in every province and territory, counts and rates per 100,000 people, each year since 1961, with about 40 city areas from 1981. The national rate was 1.6 in 2025, about half its 1975 peak.",
+  "keywords": [
+    "canada homicide rate",
+    "homicides in canada by province",
+    "canada homicides by year",
+    "canada crime statistics",
+    "homicide rate by city canada",
+    "toronto homicides by year",
+    "manitoba homicide rate",
+    "shootings in canada",
+    "statistics canada homicide survey"
+  ],
+  "licenses": [
+    {
+      "name": "Statistics Canada Open Licence",
+      "title": "Statistics Canada Open Licence",
+      "path": "https://www.statcan.gc.ca/en/terms-conditions/open-licence"
+    },
+    {
+      "name": "CC-BY-4.0",
+      "title": "DataHub's compilation and documentation only; the figures remain under the Statistics Canada Open Licence",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Statistics Canada, Table 35-10-0068-01: Number, rate and percentage changes in rates of homicide victims",
+      "path": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510006801"
+    },
+    {
+      "title": "Statistics Canada, Table 35-10-0069-01: Number of homicide victims, by method used to commit the homicide",
+      "path": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510006901"
+    },
+    {
+      "title": "Statistics Canada, Table 35-10-0071-01: Number and rate of homicide victims, by Census Metropolitan Areas",
+      "path": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510007101"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 800,
+    "gate": {
+      "minRows": 872,
+      "key": [
+        "year",
+        "region"
+      ],
+      "dateField": "year",
+      "maxKeyLoss": 0,
+      "resources": {
+        "data/by-city.csv": {
+          "minRows": 1430,
+          "key": [
+            "year",
+            "city"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0
+        },
+        "data/by-method.csv": {
+          "minRows": 364,
+          "key": [
+            "year",
+            "method"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "path": "data/homicides.csv",
+      "name": "homicides",
+      "title": "Homicides and rates by province, territory and year",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "region"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year police reported the death as a homicide, which is not always the year it happened."
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "Canada, a province or a territory. The Northwest Territories and Nunavut are separate from 1999; before that they are one row, Northwest Territories including Nunavut."
+          },
+          {
+            "name": "region_type",
+            "type": "string",
+            "description": "country, province or territory.",
+            "constraints": {
+              "enum": [
+                "country",
+                "province",
+                "territory"
+              ]
+            }
+          },
+          {
+            "name": "homicides",
+            "type": "integer",
+            "description": "Number of victims. An attack with three victims counts as three.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "rate_per_100k",
+            "type": "number",
+            "description": "Homicides per 100,000 people, as published, using Statistics Canada's 1 July population estimates.",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/by-city.csv",
+      "name": "by-city",
+      "title": "Homicides and rates by metropolitan area and year",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "city"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year police reported the death as a homicide, which is not always the year it happened."
+          },
+          {
+            "name": "city",
+            "type": "string",
+            "description": "Census metropolitan area, a city with its surrounding towns. Areas appear from the year they are first covered. Québec is Quebec City. Rest of Canada is everywhere outside the listed areas."
+          },
+          {
+            "name": "province",
+            "type": "string",
+            "description": "Province the area is in. Blank for Rest of Canada."
+          },
+          {
+            "name": "homicides",
+            "type": "integer",
+            "description": "Number of victims. An attack with three victims counts as three.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "rate_per_100k",
+            "type": "number",
+            "description": "Homicides per 100,000 people, as published, using Statistics Canada's 1 July population estimates. Ottawa-Gatineau rates for 1981 to 1985 use the 1986 population.",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/by-method.csv",
+      "name": "by-method",
+      "title": "Homicides by method and year, Canada",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "method"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year police reported the death as a homicide, which is not always the year it happened."
+          },
+          {
+            "name": "method",
+            "type": "string",
+            "description": "Main cause of death, one per victim. Fire covers burns and suffocation. Other includes poisoning, vehicles, exposure and neglect. Unknown means the method was not known.",
+            "constraints": {
+              "enum": [
+                "Shooting",
+                "Stabbing",
+                "Beating",
+                "Strangulation",
+                "Fire",
+                "Other",
+                "Unknown"
+              ]
+            }
+          },
+          {
+            "name": "homicides",
+            "type": "integer",
+            "description": "Number of victims. An attack with three victims counts as three.",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "rate-since-1961",
+      "title": "Canada’s homicide rate was 1.6 per 100,000 people in 2025, about half its 1975 peak",
+      "description": "Homicides per 100,000 people in Canada each year since 1961. The rate peaked at 3.0 in 1975, fell to 1.5 by 2013, then rose to 2.3 in 2022. It has fallen every year since, and 2025 was the lowest since 2014. The 329 people killed in the 1985 Air India bombing are not counted.",
+      "resources": [
+        "homicides"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 380,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.rate_per_100k)",
+            "as": "rate"
+          },
+          {
+            "calculate": "toNumber(datum.homicides)",
+            "as": "n"
+          },
+          {
+            "filter": "datum.region === 'Canada'"
+          },
+          {
+            "calculate": "datum.yr + ': ' + format(datum.rate, '.1f')",
+            "as": "lab"
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "yr",
+            "type": "quantitative",
+            "title": null,
+            "scale": {
+              "domainMin": 1960,
+              "nice": false
+            },
+            "axis": {
+              "format": "d",
+              "values": [
+                1960,
+                1970,
+                1980,
+                1990,
+                2000,
+                2010,
+                2020
+              ],
+              "grid": false
+            }
+          },
+          "y": {
+            "field": "rate",
+            "type": "quantitative",
+            "title": "Homicides per 100,000 people",
+            "scale": {
+              "domain": [
+                0,
+                3.5
+              ],
+              "nice": false
+            },
+            "axis": {
+              "values": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "format": "d",
+              "tickSize": 0,
+              "domain": false
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "color": "#111827",
+              "strokeWidth": 2.5
+            }
+          },
+          {
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "size": 60,
+              "opacity": 0
+            },
+            "encoding": {
+              "tooltip": [
+                {
+                  "field": "yr",
+                  "title": "Year"
+                },
+                {
+                  "field": "rate",
+                  "title": "Homicides per 100,000 people",
+                  "format": ".2f"
+                },
+                {
+                  "field": "n",
+                  "title": "Homicides"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "indexof([1975, 2013, 2022, 2025], datum.yr) >= 0"
+              }
+            ],
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "size": 70,
+              "opacity": 1,
+              "color": "#111827"
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr === 1975"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "center",
+              "dx": 0,
+              "dy": -14,
+              "fontSize": 12,
+              "color": "#111827"
+            },
+            "encoding": {
+              "text": {
+                "field": "lab"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr === 2013"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "center",
+              "dx": 0,
+              "dy": 18,
+              "fontSize": 12,
+              "color": "#111827"
+            },
+            "encoding": {
+              "text": {
+                "field": "lab"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr === 2022"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "center",
+              "dx": 0,
+              "dy": -14,
+              "fontSize": 12,
+              "color": "#111827"
+            },
+            "encoding": {
+              "text": {
+                "field": "lab"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr === 2025"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dx": -4,
+              "dy": 20,
+              "fontSize": 12,
+              "color": "#111827"
+            },
+            "encoding": {
+              "text": {
+                "field": "lab"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "rate-by-province",
+      "title": "Saskatchewan and Manitoba have homicide rates of more than 5 per 100,000, over twice Canada’s 2.0",
+      "description": "Average yearly homicide rate from 2021 to 2025. Saskatchewan (5.5) and Manitoba (5.2) are far ahead of Alberta, third with 2.3. Quebec has the lowest rate of the bigger provinces, at 1.1. Prince Edward Island had only seven homicides in the five years. The territories are left out: so few people live there that one death swings the rate.",
+      "resources": [
+        "homicides"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 380,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.rate_per_100k)",
+            "as": "rate"
+          },
+          {
+            "filter": "datum.yr >= 2021 && datum.yr <= 2025 && datum.region_type !== 'territory'"
+          },
+          {
+            "aggregate": [
+              {
+                "op": "mean",
+                "field": "rate",
+                "as": "avg"
+              }
+            ],
+            "groupby": [
+              "region",
+              "region_type"
+            ]
+          },
+          {
+            "calculate": "datum.region_type === 'country' ? 'Canada' : datum.region",
+            "as": "place"
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "place",
+            "type": "nominal",
+            "title": null,
+            "sort": {
+              "field": "avg",
+              "op": "max",
+              "order": "descending"
+            },
+            "axis": {
+              "labelFontSize": 12,
+              "ticks": false,
+              "domain": false,
+              "labelLimit": 220
+            }
+          },
+          "x": {
+            "field": "avg",
+            "type": "quantitative",
+            "title": "Homicides per 100,000 people, average of 2021 to 2025",
+            "scale": {
+              "domain": [
+                0,
+                6
+              ],
+              "nice": false
+            },
+            "axis": {
+              "values": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "format": "d"
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar",
+              "height": {
+                "band": 0.68
+              }
+            },
+            "encoding": {
+              "color": {
+                "condition": {
+                  "test": "datum.region_type === 'country'",
+                  "value": "#111827"
+                },
+                "value": "#8b929d"
+              },
+              "tooltip": [
+                {
+                  "field": "place",
+                  "title": "Place"
+                },
+                {
+                  "field": "avg",
+                  "title": "Average yearly rate, 2021 to 2025",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 6,
+              "fontSize": 12,
+              "color": "#111827"
+            },
+            "encoding": {
+              "text": {
+                "field": "avg",
+                "format": ".1f"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
