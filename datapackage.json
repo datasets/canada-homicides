@@ -1,7 +1,7 @@
 {
   "name": "canada-homicides",
   "title": "Homicide Rates in Canada by Province and City",
-  "description": "Homicides in Canada and in every province and territory, counts and rates per 100,000 people, each year since 1961, with about 40 city areas from 1981. The national rate was 1.6 in 2025, about half its 1975 peak.",
+  "description": "Homicides in Canada and in every province and territory, counts and rates per 100,000 people, each year since 1961, and in 42 city areas. The national rate was 1.6 in 2025, about half its 1975 peak.",
   "keywords": [
     "canada homicide rate",
     "homicides in canada by province",
@@ -11,7 +11,7 @@
     "toronto homicides by year",
     "manitoba homicide rate",
     "shootings in canada",
-    "statistics canada homicide survey"
+    "homicide by province"
   ],
   "licenses": [
     {
@@ -435,7 +435,7 @@
     },
     {
       "name": "rate-by-province",
-      "title": "Saskatchewan and Manitoba have homicide rates of more than 5 per 100,000, over twice Canada’s 2.0",
+      "title": "Saskatchewan and Manitoba averaged more than 5 homicides per 100,000 people from 2021 to 2025. Canada averaged 2.0",
       "description": "Average yearly homicide rate from 2021 to 2025. Saskatchewan (5.5) and Manitoba (5.2) are far ahead of Alberta, third with 2.3. Quebec has the lowest rate of the bigger provinces, at 1.1. Prince Edward Island had only seven homicides in the five years. The territories are left out: so few people live there that one death swings the rate.",
       "resources": [
         "homicides"
